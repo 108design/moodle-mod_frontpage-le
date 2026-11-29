@@ -10,8 +10,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 $plugin->component = 'mod_frontpage';
-$plugin->version = 2026010110;
+$plugin->version = 2026010111;
 $plugin->requires = 2024100700;
 $plugin->maturity = MATURITY_BETA;
-$plugin->release = '0.8.3-beta';
+$plugin->release = '0.8.4-beta';
 $plugin->dependencies = ['local_frontpage' => 2026010108];
